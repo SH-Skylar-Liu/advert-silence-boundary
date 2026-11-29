@@ -69,6 +69,9 @@ Four workers is the knee. Whole archive (134,000 unique adverts × 26.25 s ≈ 9
 material): **about 24 days** at the best measured throughput, against 76 days assumed
 sequentially. This batch (19,503 unique adverts, 142 h) needs about 83 GPU hours.
 
+Note (November 2026): the archive count above was an early rounded figure. The count in the
+BFI metadata is 136,929 unique adverts (about 998 h of material), which still gives about 24 days.
+
 Not yet measured: 12 and 16 workers; and the shot-by-shot (`--timestamps`) output mode,
 which produces far more tokens — the 2.45 reference figure was probably measured in that
 mode, so the two modes must not share one RTFX.

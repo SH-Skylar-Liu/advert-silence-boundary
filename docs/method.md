@@ -270,7 +270,7 @@ itself. Qwen3.8-27B-NVFP4 on one GPU, video captioning at 2 fps:
 | 8 | 1.71× | 0.586 | 3.80× |
 
 Four workers is the knee; eight is saturated, so the bottleneck is the GPU rather than
-the server's concurrency limit. Whole archive (134,000 unique adverts × 26.25 s ≈ 977 h
+the server's concurrency limit. Whole archive (136,929 unique adverts × 26.25 s ≈ 998 h
 of material): about **24 days**, against 76 assumed sequentially.
 
 ---

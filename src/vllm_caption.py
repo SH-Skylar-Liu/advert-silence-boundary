@@ -243,8 +243,8 @@ def main() -> None:
               "  ".join(f"{r['workers']}w {r['throughput_x'] / base:.2f}x" for r in rows))
         best = max(rows, key=lambda r: r["throughput_x"] or 0)
         # Re-estimate the whole archive from measured throughput:
-        # 134,000 unique adverts x 26.25s measured mean duration
-        material_h = 134000 * 26.25 / 3600
+        # 136,929 unique adverts (BFI metadata count) x 26.25s measured mean duration
+        material_h = 136929 * 26.25 / 3600
         days = material_h / best["throughput_x"] / 24
         print(f"\nbest concurrency {best['workers']} -> {best['throughput_x']}x real time; "
               f"whole archive ({material_h:,.0f}h of material) would take about {days:.1f} days "
